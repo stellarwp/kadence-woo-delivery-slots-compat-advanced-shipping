@@ -1,10 +1,10 @@
 <?php
 /**
- * Plugin Name:     WooCommerce Delivery Slots by Iconic [WooCommerce Advanced Shipping]
+ * Plugin Name:     WooCommerce Delivery Slots by Kadence [WooCommerce Advanced Shipping]
  * Plugin URI:      https://iconicwp.com/products/woocommerce-delivery-slots/
- * Description:     Compatibility between WooCommerce Delivery Slots by Iconic and WooCommerce Advanced Shipping by Jeroen Sormani.
- * Author:          Iconic
- * Author URI:      https://iconicwp.com/
+ * Description:     Compatibility between WooCommerce Delivery Slots by Kadence and WooCommerce Advanced Shipping by Jeroen Sormani.
+ * Author:          Kadence WP
+ * Author URI:      https://www.kadencewp.com/
  * Text Domain:     iconic-compat-advanced-shipping
  * Domain Path:     /languages
  * Version:         0.1.0
@@ -16,7 +16,7 @@ if ( ! defined( 'WPINC' ) ) {
 }
 
 /**
- * Iconic Compat Advanced Shipping
+ * Kadence Compat Advanced Shipping
  *
  * @package Iconic_Compat_Advanced_Shipping
  * @version 0.1.0
